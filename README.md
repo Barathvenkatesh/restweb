@@ -44,7 +44,7 @@ alt="Restaurant manager"><h3>Arun Kumar</h3><p>General Manager</p></article>
 <article class="team-card"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Customer relations manager"><h3>Meera Nair</h3><p>Customer Relations Manager</p></article>
 </div></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
 
-
+```
 
 
 ## OUTPUT:
